@@ -5,6 +5,7 @@ Domain-level checks that sit on top of the ML model:
 """
 import re
 import time
+import unicodedata
 from datetime import datetime, timezone
 
 import requests
@@ -214,3 +215,129 @@ def get_domain_age_days(url):
     ttl = _CACHE_OK_SECONDS if age is not None else _CACHE_FAIL_SECONDS
     _age_cache[domain] = (time.time() + ttl, age)
     return age
+
+# ---------------- homoglyph & punycode (IDN) checks ----------------
+
+# Non-Latin lookalike characters mapped to their Latin/ASCII visual twins
+_CONFUSABLES = str.maketrans({
+    # Cyrillic lookalikes
+    "\u0430": "a",  # а
+    "\u0435": "e",  # е
+    "\u043e": "o",  # о
+    "\u0440": "p",  # р
+    "\u0441": "c",  # с
+    "\u0443": "y",  # у
+    "\u0445": "x",  # х
+    "\u0456": "i",  # і
+    "\u0458": "j",  # ј
+    "\u0455": "s",  # ѕ
+    "\u0501": "d",  # ԁ
+    "\u04bb": "h",  # һ
+    "\u04cf": "l",  # ӏ
+    # Greek lookalikes
+    "\u03b1": "a",  # α
+    "\u03b5": "e",  # ε
+    "\u03b9": "i",  # ι
+    "\u03bf": "o",  # ο
+    "\u03c1": "p",  # ρ
+    "\u03c5": "y",  # υ
+    "\u03ba": "k",  # κ
+    "\u03bd": "v",  # ν
+    # Common Latin accented / dotless lookalikes
+    "\u0131": "i",  # ı (Turkish dotless i)
+})
+
+
+def _decode_idna_label(label):
+    """Decodes a punycode label (xn--...) to Unicode, or returns it unchanged."""
+    if label.startswith("xn--"):
+        try:
+            return label.encode("ascii").decode("idna")
+        except UnicodeError:
+            return label
+    return label
+
+
+def _get_scripts(text):
+    """Returns the set of Unicode scripts (e.g. LATIN, CYRILLIC) used by letters in text."""
+    scripts = set()
+    for ch in text:
+        if ch.isalpha():
+            name = unicodedata.name(ch, "")
+            if name:
+                scripts.add(name.split()[0])
+    return scripts
+
+
+def check_homoglyph_attack(url):
+    """
+    Detects Internationalized Domain Name (IDN) Punycode and lookalike homoglyph attacks.
+    Returns a tuple: (flags_list, risk_floor)
+    """
+    ext = tldextract.extract(url)
+    if not ext.domain or not ext.suffix:
+        return [], 0
+
+    host_parts = [p for p in (ext.subdomain, ext.domain, ext.suffix) if p]
+    raw_labels = ".".join(host_parts).lower().split(".")
+    decoded_labels = [_decode_idna_label(lbl) for lbl in raw_labels]
+
+    # Check if raw URL had xn-- OR if raw Unicode turns into xn-- when encoded
+    has_punycode = any(lbl.startswith("xn--") for lbl in raw_labels)
+    if not has_punycode:
+        try:
+            ascii_host = ".".join(raw_labels).encode("idna").decode("ascii")
+            has_punycode = any(lbl.startswith("xn--") for lbl in ascii_host.split("."))
+        except UnicodeError:
+            pass
+
+    flags = []
+    risk_floor = 0
+
+    # 1. Flag Punycode / IDN usage
+    if has_punycode:
+        flags.append({
+            "label": "Uses internationalized Punycode (xn--) domain",
+            "severity": "medium",
+        })
+        risk_floor = max(risk_floor, 45)
+
+    # 2. Check for mixed scripts (e.g. Latin + Cyrillic) inside the domain/subdomain
+    domain_and_sub = decoded_labels[:-1]  # exclude suffix like .com
+    all_scripts = set()
+    for lbl in domain_and_sub:
+        scripts = _get_scripts(lbl)
+        all_scripts.update(scripts)
+        if len(scripts) > 1:
+            script_list = " + ".join(sorted(scripts))
+            flags.append({
+                "label": f"Mixed-script homoglyph characters detected ({script_list})",
+                "severity": "high",
+            })
+            risk_floor = max(risk_floor, 88)
+            break
+
+    # Also catch different scripts across labels (e.g. Cyrillic subdomain + Latin domain)
+    if risk_floor < 88 and len(all_scripts) > 1:
+        script_list = " + ".join(sorted(all_scripts))
+        flags.append({
+            "label": f"Mixed scripts across domain labels ({script_list})",
+            "severity": "high",
+        })
+        risk_floor = max(risk_floor, 85)
+
+    # 3. Translate lookalike characters to ASCII and check if it impersonates a brand
+    for lbl in domain_and_sub:
+        ascii_guess = unicodedata.normalize("NFKC", lbl).translate(_CONFUSABLES)
+        if ascii_guess != lbl:
+            compact_guess = ascii_guess.replace("-", "")
+            for brand, domains in BRANDS.items():
+                if brand in compact_guess or _edit_distance(compact_guess, brand) <= (1 if len(brand) >= 6 else 0):
+                    flags.append({
+                        "label": f"Homoglyph spoof impersonating {domains[0]}",
+                        "severity": "high",
+                    })
+                    risk_floor = max(risk_floor, 92)
+                    return flags, risk_floor
+
+    return flags, risk_floor

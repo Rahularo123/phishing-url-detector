@@ -1,11 +1,14 @@
 import os
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from flask import Flask, request, jsonify
 import pandas as pd
 import joblib
 import tldextract
 from features import extract_features
-from domain_checks import get_domain_age_days, check_brand_impersonation, is_official_domain
+from domain_checks import get_domain_age_days, check_brand_impersonation, is_official_domain, check_homoglyph_attack
+from ssl_checks import check_ssl_certificate
+from threat_intel import check_threat_intel
 
 app = Flask(__name__)
 
@@ -71,12 +74,29 @@ def plural(n, word):
 
 
 def apply_domain_checks(url, risk_score, flags):
-    """Hybrid Intelligence Layer: Brand Impersonation + Two-Way Domain Age."""
-    # 1. If it is a verified authentic brand domain, cap risk immediately
+    """Hybrid Intelligence Layer: Threat Intel + Brand Impersonation + Domain Age + SSL."""
+    # 1. Check live Threat Intelligence (Google Safe Browsing)
+    intel_flags, intel_floor = check_threat_intel(url)
+    if intel_flags:
+        flags.extend(intel_flags)
+        risk_score = max(risk_score, intel_floor)
+        flags.sort(key=lambda f: SEVERITY_ORDER.get(f.get("severity"), 2))
+        return risk_score, flags
+
+    # 2. If it is a verified authentic brand domain, cap risk immediately
     if is_official_domain(url):
         return min(risk_score, 10), flags
 
-    # 2. Check for typosquatting / brand impersonation
+    # 3. Check for homoglyph / Punycode (IDN) spoofing
+    homoglyph_flags, homoglyph_floor = check_homoglyph_attack(url)
+    if homoglyph_flags:
+        flags.extend(homoglyph_flags)
+        risk_score = max(risk_score, homoglyph_floor)
+        if homoglyph_floor >= 85:
+            flags.sort(key=lambda f: SEVERITY_ORDER.get(f.get("severity"), 2))
+            return risk_score, flags
+
+    # 4. Check for typosquatting / brand impersonation
     brand_flag = check_brand_impersonation(url)
     if brand_flag:
         flags.append(brand_flag)
@@ -85,8 +105,13 @@ def apply_domain_checks(url, risk_score, flags):
         flags.sort(key=lambda f: SEVERITY_ORDER.get(f.get("severity"), 2))
         return risk_score, flags
 
-    # 3. Two-Way Domain Age verification (RDAP)
-    age_days = get_domain_age_days(url)
+    # 5. Run RDAP Domain Age & SSL Certificate fetch in parallel for speed
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        age_future = executor.submit(get_domain_age_days, url)
+        ssl_warmup = executor.submit(check_ssl_certificate, url)
+        age_days = age_future.result()
+        ssl_warmup.result()
+
     if age_days is not None:
         if age_days < 30:
             label = "Domain registered today" if age_days == 0 else f"Domain registered {plural(age_days, 'day')} ago"
@@ -100,9 +125,15 @@ def apply_domain_checks(url, risk_score, flags):
             # Protect legitimate web-app dashboard paths from false positive length spikes
             risk_score = min(risk_score, 15)
 
+    # 6. Apply SSL forensics using the cached certificate + real domain_age_days
+    ssl_flags, ssl_delta, ssl_floor = check_ssl_certificate(url, domain_age_days=age_days)
+    if ssl_flags:
+        flags.extend(ssl_flags)
+        risk_score = min(risk_score + ssl_delta, 100)
+        risk_score = max(risk_score, ssl_floor)
+
     flags.sort(key=lambda f: SEVERITY_ORDER.get(f.get("severity"), 2))
     return risk_score, flags
-
 
 @app.route('/predict', methods=['POST'])
 def predict():

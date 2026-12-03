@@ -8,6 +8,8 @@ import ssl
 import time
 from urllib.parse import urlparse
 
+import certifi
+
 # Cache results so scanning the same domain twice is instant
 # host -> (expires_at, result_dict)
 _ssl_cache = {}
@@ -29,7 +31,7 @@ def _fetch_cert_info(hostname, port=443):
     if cached and cached[0] > time.time():
         return cached[1]
 
-    ctx = ssl.create_default_context()
+    ctx = ssl.create_default_context(cafile=certifi.where())
     result = {"status": "unreachable"}
 
     try:

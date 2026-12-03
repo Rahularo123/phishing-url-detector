@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 
 import requests
 import tldextract
+import whois
 
 # brand name -> official domains (the first one is shown to the user)
 BRANDS = {
@@ -85,14 +86,21 @@ def _normalized_variants(text):
 
 
 def _edit_distance(a, b):
-    """Number of single-character edits needed to turn a into b."""
-    prev = list(range(len(b) + 1))
-    for i, ca in enumerate(a, 1):
-        curr = [i]
-        for j, cb in enumerate(b, 1):
-            curr.append(min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + (ca != cb)))
-        prev = curr
-    return prev[-1]
+    """Number of single-character edits (including adjacent swaps) needed to turn a into b."""
+    la, lb = len(a), len(b)
+    dp = [[0] * (lb + 1) for _ in range(la + 1)]
+    for i in range(la + 1):
+        dp[i][0] = i
+    for j in range(lb + 1):
+        dp[0][j] = j
+    for i in range(1, la + 1):
+        for j in range(1, lb + 1):
+            cost = 0 if a[i - 1] == b[j - 1] else 1
+            best = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                best = min(best, dp[i - 2][j - 2] + 1)
+            dp[i][j] = best
+    return dp[la][lb]
 
 
 def _registered_domain(url):
@@ -104,6 +112,9 @@ def _registered_domain(url):
 
 def is_official_domain(url):
     return _registered_domain(url) in OFFICIAL_DOMAINS
+
+
+_FIVE_LETTER_SAFE_WORDS = {"apply", "ample", "stream", "team", "steak", "steal", "abode"}
 
 
 def check_brand_impersonation(url):
@@ -122,13 +133,14 @@ def check_brand_impersonation(url):
     sub_labels = [s for s in ext.subdomain.lower().split(".") if s]
 
     # every word-like piece of the hostname we want to compare against brands
-    pieces = set(label.split("-"))
+    domain_pieces = set(label.split("-")) | {compact}
+    pieces = set(domain_pieces)
     for s in sub_labels:
         pieces.add(s)
         pieces.add(s.replace("-", ""))
         pieces.update(s.split("-"))
     pieces.discard("")
-    disguise_candidates = pieces | {compact}
+    disguise_candidates = pieces
 
     # brands that own this label on another TLD (google.de, amazon.de) are skipped
     brands = {b: d for b, d in BRANDS.items() if label != b}
@@ -152,6 +164,9 @@ def check_brand_impersonation(url):
             if len(brand) >= 6:
                 limit = 1 if len(brand) < 8 else 2
                 if _edit_distance(cand, brand) <= limit:
+                    return {"label": f"Looks like a misspelling of {official}", "severity": "high"}
+            elif len(brand) == 5 and cand in domain_pieces and cand not in _FIVE_LETTER_SAFE_WORDS:
+                if _edit_distance(cand, brand) <= 1:
                     return {"label": f"Looks like a misspelling of {official}", "severity": "high"}
 
     # 3. the exact brand name used on an unrelated domain
@@ -179,14 +194,26 @@ def _lookup_age_days(domain):
             timeout=4,
             headers={"Accept": "application/rdap+json"},
         )
-        if resp.status_code != 200:
-            return None
-        for event in resp.json().get("events", []):
-            if event.get("eventAction") == "registration":
-                registered_at = datetime.fromisoformat(event["eventDate"].replace("Z", "+00:00"))
-                if registered_at.tzinfo is None:
-                    registered_at = registered_at.replace(tzinfo=timezone.utc)
-                return max((datetime.now(timezone.utc) - registered_at).days, 0)
+        if resp.status_code == 200:
+            for event in resp.json().get("events", []):
+                if event.get("eventAction") == "registration":
+                    registered_at = datetime.fromisoformat(event["eventDate"].replace("Z", "+00:00"))
+                    if registered_at.tzinfo is None:
+                        registered_at = registered_at.replace(tzinfo=timezone.utc)
+                    return max((datetime.now(timezone.utc) - registered_at).days, 0)
+    except Exception:
+        pass
+
+    # Fallback to WHOIS for TLDs unsupported by rdap.org (e.g. .edu)
+    try:
+        w = whois.whois(domain, quiet=True, timeout=4)
+        created = w.creation_date
+        if isinstance(created, (list, tuple)):
+            created = next((d for d in created if isinstance(d, datetime)), None)
+        if isinstance(created, datetime):
+            if created.tzinfo is None:
+                created = created.replace(tzinfo=timezone.utc)
+            return max((datetime.now(timezone.utc) - created).days, 0)
     except Exception:
         return None
     return None
@@ -294,16 +321,8 @@ def check_homoglyph_attack(url):
     flags = []
     risk_floor = 0
 
-    # 1. Flag Punycode / IDN usage
-    if has_punycode:
-        flags.append({
-            "label": "Uses internationalized Punycode (xn--) domain",
-            "severity": "medium",
-        })
-        risk_floor = max(risk_floor, 45)
-
-    # 2. Check for mixed scripts (e.g. Latin + Cyrillic) inside the domain/subdomain
-    domain_and_sub = decoded_labels[:-1]  # exclude suffix like .com
+    # 1. Inspect Unicode scripts across domain & subdomain (exclude suffix like .com)
+    domain_and_sub = decoded_labels[:-1]
     all_scripts = set()
     for lbl in domain_and_sub:
         scripts = _get_scripts(lbl)
@@ -325,6 +344,20 @@ def check_homoglyph_attack(url):
             "severity": "high",
         })
         risk_floor = max(risk_floor, 85)
+
+    # 2. Flag Punycode / IDN usage (informational low risk if pure single-script Latin)
+    if has_punycode:
+        if all_scripts == {"LATIN"}:
+            flags.append({
+                "label": "Uses internationalized Punycode (xn--) domain",
+                "severity": "low",
+            })
+        else:
+            flags.append({
+                "label": "Uses internationalized Punycode (xn--) domain",
+                "severity": "medium",
+            })
+            risk_floor = max(risk_floor, 45)
 
     # 3. Translate lookalike characters to ASCII and check if it impersonates a brand
     for lbl in domain_and_sub:

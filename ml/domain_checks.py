@@ -186,6 +186,29 @@ _age_cache = {}  # registered domain -> (expires_at, age_in_days or None)
 _CACHE_OK_SECONDS = 24 * 3600
 _CACHE_FAIL_SECONDS = 600
 
+# Multi-tenant hosting platforms where parent domain age does not reflect user subdomains
+SHARED_HOSTING_DOMAINS = {
+    "pages.dev", "workers.dev", "blogspot.com", "github.io", "gitlab.io",
+    "vercel.app", "netlify.app", "4everland.app", "surge.sh", "wasmer.app",
+    "framer.app", "framer.ai", "bolt.host", "edgeone.dev", "builtwithrocket.new",
+    "typedream.app", "craftum.io", "trycloudflare.com", "ngrok.io", "ngrok-free.app",
+    "duckdns.org", "square.site", "weebly.com", "weeblysite.com", "webflow.io",
+    "wixsite.com", "gitbook.io", "cpanel.site", "cprapid.com", "herokuapp.com",
+    "pantheonsite.io", "000webhostapp.com", "linodeobjects.com", "backblazeb2.com",
+    "misitiohostgator.com",
+}
+
+
+def is_shared_hosting_subdomain(url):
+    """True when URL uses a tenant subdomain on a multi-user hosting platform."""
+    ext = tldextract.extract(url)
+    if not ext.domain or not ext.suffix or not ext.subdomain:
+        return False
+    if ext.subdomain.lower() == "www":
+        return False
+    registered = f"{ext.domain}.{ext.suffix}".lower()
+    return registered in SHARED_HOSTING_DOMAINS
+
 
 def _lookup_age_days(domain):
     try:
@@ -221,6 +244,9 @@ def _lookup_age_days(domain):
 
 def get_domain_age_days(url):
     """Age of the domain in days, or None if it can't be determined."""
+    if is_shared_hosting_subdomain(url):
+        return None
+
     domain = _registered_domain(url)
     if not domain:
         return None

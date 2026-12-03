@@ -114,3 +114,31 @@ Full request/response schemas are documented in [`docs/API_CONTRACT.md`](./docs/
 | `GET` | `/api/history/:id` | Fetch full flag details for a specific scan |
 | `DELETE` | `/api/history/:id` | Delete a scan record |
 | `GET` | `/api/dashboard/stats` | Return aggregate scan counts by verdict |
+
+---
+
+## Evaluation Results
+
+The complete hybrid detection pipeline (ML model + threat intelligence + homoglyph/brand checks + parallel RDAP & SSL forensics) was evaluated across two separate benchmarks:
+
+### Set A: Real-World Benchmark (589 URLs)
+*Composition: 289 live real-world phishing URLs + 300 real-world legitimate URLs (deep paths, query strings, and Indian/international domains).*
+
+| Metric | Strict Phishing ($\ge 70$) | Flagged Alert ($\ge 40$, `Suspicious` + `Phishing`) |
+| :--- | :---: | :---: |
+| **Accuracy** | **92.36%** | **90.15%** |
+| **Precision** | **91.50%** | **85.76%** |
+| **Recall** | **93.08%** | **95.85%** |
+| **F1-Score** | **92.28%** | **90.52%** |
+| **False Positive Rate** | **8.33%** | **15.33%** |
+
+### Set B: Synthetic Attacks & Hard Negatives (400 URLs)
+*Composition: 200 synthetic phishing URLs across 8 attack vectors (homoglyphs, Punycode, mixed-script, leetspeak, typosquatting, brand-in-hostname, IP/`@` tricks, keyword stuffing) + 200 hard-negative safe URLs (whitelisted domains, brand-substring CDNs, mature long URLs, and legitimate European IDN domains).*
+
+| Metric | Strict Phishing ($\ge 70$) | Flagged Alert ($\ge 40$, `Suspicious` + `Phishing`) |
+| :--- | :---: | :---: |
+| **Accuracy** | **99.25%** | **97.75%** |
+| **Precision** | **98.52%** | **95.69%** |
+| **Recall** | **100.00%** | **100.00%** |
+| **F1-Score** | **99.26%** | **97.80%** |
+| **False Positive Rate** | **1.50%** | **4.50%** |

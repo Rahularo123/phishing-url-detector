@@ -1,0 +1,401 @@
+﻿url,label,type,riskScore,verdict,latency_ms,flags
+http://203.0.113.6/facebook/secure/update?id=o1uvmjek,phishing,ip_or_at_trick,100,Phishing,638.2,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name | [medium] Multiple suspicious keywords detected in URL
+https://iitr.ac.in/article/2026/12/03/research-update-xp1k6segh2,safe,mature_long_url,15,Safe,1675.7,
+https://accounts.ebay.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,623.9,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://login.google.com.login-qu3p.online/secure/update?id=,phishing,brand_in_hostname,100,Phishing,626.9,[high] Mimics google.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://ad0be.com/kyc/update,phishing,leetspeak,85,Phishing,634.0,[high] Looks like a misspelling of adobe.com
+https://iitr.ac.in/news/technology-irlr65gwtj,safe,mature_long_url,15,Safe,2150.2,
+https://fonts.googleapis.com,safe,legit_brand_substring,1,Safe,2062.6,
+http://login-linkedin-login.icu/login.php,phishing,brand_word_unrelated,100,Phishing,412.0,[high] No HTTPS encryption | [medium] Uses the name 'linkedin' but is not linkedin.com
+https://ιrctc.com/kyc/update8sxfsd0m,phishing,mixed_script,100,Phishing,424.5,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://coursera.org/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,2123.1,
+https://secure.icicibank.com/account/settings/security?ref=nav&session=ngosas1j8h30,safe,whitelisted_official_brand,10,Safe,472.8,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://s3.amazonaws.com/index.html,safe,legit_brand_substring,15,Safe,1646.3,
+https://thapar.edu/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,2432.8,
+https://netbanking.facebook.com/kyc/update-details?ref=19jlelhwqor2,safe,whitelisted_official_brand,10,Safe,351.1,[medium] Multiple suspicious keywords detected in URL
+http://203.0.113.68/instagram/kyc/updatef3u942gs,phishing,ip_or_at_trick,100,Phishing,294.3,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+http://account-uidai-kyc.ga/login.php,phishing,brand_word_unrelated,100,Phishing,338.1,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'uidai' but is not uidai.gov.in
+https://www.nature.com/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,2226.3,
+https://www.müller.de/en/about,safe,legit_idn,65,Suspicious,1592.7,"[high] Invalid, expired, or untrusted SSL certificate | [low] Uses internationalized Punycode (xn--) domain"
+https://www.yahoo.com/questions/48255/how-to-parse-urls?answertab=votes,safe,mature_long_url,10,Safe,667.1,
+https://udiai.com/secure/update?id=,phishing,typosquat,94,Phishing,379.4,[high] Looks like a misspelling of uidai.gov.in | [medium] Multiple suspicious keywords detected in URL
+https://g1thub.in/auth/otprn4qns0k,phishing,leetspeak,99,Phishing,339.5,[high] Looks like a misspelling of github.com
+https://s3.amazonaws.com/api/v2/info,safe,legit_brand_substring,15,Safe,268.3,
+https://login.flipkart.com/,safe,whitelisted_official_brand,0,Safe,373.4,
+https://www.thapar.edu/courses/machine-learning?utm_source=home&ref=4c799if8xi,safe,mature_long_url,15,Safe,649.4,[low] High density of special characters
+https://netbanking.linkedin.com/verify/email?token=0klkrgwq11py&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,452.3,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.müller.de/de/suche?q=info,safe,legit_idn,100,Phishing,367.7,"[high] Invalid, expired, or untrusted SSL certificate | [low] Uses internationalized Punycode (xn--) domain"
+https://adob3.in/auth/otp,phishing,leetspeak,85,Phishing,304.2,[high] Looks like a misspelling of adobe.com
+https://www.müller.de,safe,legit_idn,65,Suspicious,351.5,"[high] Invalid, expired, or untrusted SSL certificate | [low] Uses internationalized Punycode (xn--) domain"
+https://xn--amzon-5ve.com/webscr?cmd=_loginja56j8ci,phishing,homoglyph_punycode,100,Phishing,336.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating amazon.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.stackoverflow.com/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,1837.6,
+https://u1dai.net/webscr?cmd=_login,phishing,leetspeak,98,Phishing,360.6,[high] Looks like a misspelling of uidai.gov.in
+https://googӏe.in/webscr?cmd=_loginlu18rzei,phishing,homoglyph_unicode,100,Phishing,320.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating google.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.münchen.de/en/about,safe,legit_idn,0,Safe,1443.0,[low] Uses internationalized Punycode (xn--) domain
+https://login.microsoftonline.com/static/main.css,safe,legit_brand_substring,15,Safe,1492.3,
+https://paypa1.co/verify/account,phishing,leetspeak,97,Phishing,379.0,[high] Looks like a misspelling of paypal.com | [medium] Multiple suspicious keywords detected in URL
+https://ebаy.com/confirm?session=,phishing,homoglyph_unicode,92,Phishing,392.6,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating ebay.com | [medium] Uses internationalized Punycode (xn--) domain
+https://theguardian.com/r/netsec/comments/6x5lyctfeb/discussion/?sort=top,safe,mature_long_url,15,Safe,1247.3,
+http://account-facebook-login.info/secure/update?id=17wqq84z,phishing,brand_word_unrelated,100,Phishing,345.5,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'facebook' but is not facebook.com
+https://1rctc.com/confirm?session=,phishing,leetspeak,100,Phishing,386.2,[high] Looks like a misspelling of irctc.co.in
+https://nasa.gov/r/netsec/comments/ccfyrggbdr/discussion/?sort=top,safe,mature_long_url,15,Safe,2082.1,
+https://secure.dropbox.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,309.2,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://adobe.com.wallet-yjhm.top/confirm?session=,phishing,brand_in_hostname,99,Phishing,316.0,[high] Mimics adobe.com using a different domain
+https://login.instagram.com/verify/email?token=p29oemgtvbhg&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,419.3,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://ιrctc.com/verify/account,phishing,mixed_script,92,Phishing,427.4,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.düsseldorf.de/,safe,legit_idn,5,Safe,1588.4,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://linkeedin.co/kyc/update,phishing,typosquat,91,Phishing,349.1,[high] Looks like a misspelling of linkedin.com
+https://һdfcbank.com/kyc/updatekerruim3,phishing,mixed_script,100,Phishing,284.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating hdfcbank.com | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--netfli-gsf.com/webscr?cmd=_login,phishing,homoglyph_punycode,100,Phishing,365.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating netflix.com | [medium] Uses internationalized Punycode (xn--) domain
+http://login-sbi-secure.ml/secure/update?id=,phishing,brand_word_unrelated,99,Phishing,344.8,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'sbi' but is not sbi.co.in
+https://mail.adobe.com/,safe,whitelisted_official_brand,0,Safe,318.6,
+http://203.0.113.185/hdfcbank/verify/account,phishing,ip_or_at_trick,100,Phishing,325.6,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name | [medium] Multiple suspicious keywords detected in URL
+https://yahoo.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,10,Safe,304.6,[low] High density of special characters
+https://xn--mirosoft-gch.com/verify/accountemxxbumn,phishing,homoglyph_punycode,100,Phishing,302.4,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating microsoft.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://raw.githubusercontent.com/v1/status,safe,legit_brand_substring,15,Safe,1633.8,
+https://who.int/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,6158.4,[low] High density of special characters
+https://coursera.org/questions/35700/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,349.1,
+https://www.microsoft.com.verify-pj0s.tk/signin.html1ybdqcoc,phishing,brand_in_hostname,100,Phishing,307.7,[high] Mimics microsoft.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://yahoo.com/article/2026/12/03/research-update-mslerplt5k,safe,mature_long_url,10,Safe,318.9,
+https://paуpal.com/secure/update?id=5s5xannh,phishing,mixed_script,100,Phishing,304.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating paypal.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.python.org/article/2026/12/03/research-update-ruzot9x58n,safe,mature_long_url,15,Safe,1832.6,
+https://secure.hdfcbank.com/kyc/update-details?ref=e93afnw12pcr,safe,whitelisted_official_brand,10,Safe,502.0,[medium] Multiple suspicious keywords detected in URL
+http://login-apple-wallet.site/verify/account,phishing,brand_word_unrelated,100,Phishing,396.4,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'apple' but is not apple.com
+https://login.sbi.com.update-7ofx.buzz/secure/update?id=,phishing,brand_in_hostname,100,Phishing,517.9,[medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains | [medium] Uses the name 'sbi' but is not sbi.co.in
+https://developer.google.com/,safe,whitelisted_official_brand,1,Safe,428.9,
+http://login-whatsapp-support.top/webscr?cmd=_login,phishing,brand_word_unrelated,100,Phishing,428.3,[high] No HTTPS encryption | [medium] Uses the name 'whatsapp' but is not whatsapp.com
+https://xn--sb-ioc.com/kyc/update,phishing,homoglyph_punycode,92,Phishing,356.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating sbi.co.in | [medium] Uses internationalized Punycode (xn--) domain
+http://billing-icicibank-confirm.icu/webscr?cmd=_login,phishing,brand_word_unrelated,100,Phishing,287.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'icicibank' but is not icicibank.com
+https://www.facebook.com@3bw5ol0.icu/auth/otpa2s2oags,phishing,ip_or_at_trick,100,Phishing,2938.4,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://irctc.co.in/help/contact-us?topic=billing&id=84ts30kvickh,safe,whitelisted_official_brand,10,Safe,314.1,[low] High density of special characters
+https://developer.microsoft.com/kyc/update-details?ref=9ay2doqc8pzj,safe,whitelisted_official_brand,10,Safe,316.2,
+https://www.wikipedia.org/search?q=confusion+matrix&page=2,safe,mature_long_url,15,Safe,2509.4,[low] High density of special characters
+https://hdfcbank.com.verify-5re6.cf/verify/accountiih9qye0,phishing,brand_in_hostname,100,Phishing,387.2,[high] Mimics hdfcbank.com using a different domain | [medium] Multiple suspicious keywords detected in URL
+https://www.münchen.de/,safe,legit_idn,0,Safe,315.0,[low] Uses internationalized Punycode (xn--) domain
+https://secure.flipkart.com/account/settings/security?ref=nav&session=lqed8je91t6r,safe,whitelisted_official_brand,10,Safe,328.4,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://банк.whatsapp-signin-xco.tk/login.phpzeuw324r,phishing,mixed_script,100,Phishing,361.8,[high] Mixed scripts across domain labels (CYRILLIC + LATIN) | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://coursera.org/courses/machine-learning?utm_source=home&ref=o1h4v5z7fr,safe,mature_long_url,15,Safe,304.3,[low] High density of special characters
+http://verify-irctc-update.xyz/verify/account,phishing,brand_word_unrelated,100,Phishing,344.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'irctc' but is not irctc.co.in
+https://аdobe.com/kyc/update6dqt4vhe,phishing,homoglyph_unicode,100,Phishing,243.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating adobe.com | [medium] Uses internationalized Punycode (xn--) domain
+https://thapar.edu/questions/87625/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,554.7,
+https://login.hdfcbank.com.signin-g68e.ml/confirm?session=1k3uho45,phishing,brand_in_hostname,100,Phishing,642.6,[high] Mimics hdfcbank.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+http://203.0.113.89/ebay/login.php,phishing,ip_or_at_trick,100,Phishing,306.3,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,357.4,[low] High density of special characters
+https://login.dropbox.com.billing-92el.ga/kyc/update5zahcgz7,phishing,brand_in_hostname,100,Phishing,285.2,[high] Mimics dropbox.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://developer.sbi.co.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,315.1,[low] High density of special characters
+https://www.nature.com/questions/92283/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,405.4,
+https://sbі.net/login.php,phishing,homoglyph_unicode,92,Phishing,342.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating sbi.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--aobe-0ye.com/verify/account,phishing,homoglyph_punycode,100,Phishing,306.7,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating adobe.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://adboe.com/confirm?session=whgpuqnr,phishing,typosquat,100,Phishing,314.4,[high] Looks like a misspelling of adobe.com
+https://login.apple.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,281.6,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://gihtub.co/login.php9k99iyl2,phishing,typosquat,98,Phishing,349.3,[high] Looks like a misspelling of github.com
+https://flipkarrt.com/auth/otp,phishing,typosquat,85,Phishing,317.1,[high] Looks like a misspelling of flipkart.com
+https://mail.paytm.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,365.8,[low] High density of special characters
+https://www.köln.de/,safe,legit_idn,0,Safe,3127.5,[low] Uses internationalized Punycode (xn--) domain
+https://вход.google-update-wx7.cf/login.php,phishing,mixed_script,100,Phishing,333.2,[high] Mixed scripts across domain labels (CYRILLIC + LATIN) | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+http://verify-irctc-account.live/auth/otp919ctjja,phishing,brand_word_unrelated,100,Phishing,329.5,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'irctc' but is not irctc.co.in
+https://android.googlesource.com/docs,safe,legit_brand_substring,15,Safe,2086.0,
+https://login.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,311.8,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+http://203.0.113.31/sbi/login.php,phishing,ip_or_at_trick,100,Phishing,328.6,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://who.int/article/2026/12/03/research-update-mjxf8m6tl1,safe,mature_long_url,15,Safe,321.2,
+https://www.amazon.com.kyc-vwk9.buzz/login.php,phishing,brand_in_hostname,100,Phishing,358.1,[high] Mimics amazon.com using a different domain | [medium] Unusually high number of subdomains
+https://micrоsoft.co/verify/account,phishing,homoglyph_unicode,92,Phishing,454.5,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating microsoft.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.paypal.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,289.4,[low] High density of special characters
+https://xn--gthub-n2e.com/login.php,phishing,homoglyph_punycode,100,Phishing,341.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating github.com | [medium] Uses internationalized Punycode (xn--) domain
+https://secure.linkedin.com/help/contact-us?topic=billing&id=e9majil6upbh,safe,whitelisted_official_brand,10,Safe,411.4,[low] High density of special characters
+https://www.apple.com/account/settings/security?ref=nav&session=ezzx4gh2mxst,safe,whitelisted_official_brand,10,Safe,384.9,[low] High density of special characters
+https://www.nytimes.com/news/technology-ed3r4wx5ys,safe,mature_long_url,15,Safe,1411.7,
+http://verify-whatsapp-support.xyz/verify/account,phishing,brand_word_unrelated,100,Phishing,329.2,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'whatsapp' but is not whatsapp.com
+http://confirm-amazon-wallet.cf/kyc/update,phishing,brand_word_unrelated,100,Phishing,310.9,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'amazon' but is not amazon.com
+https://www.instagram.com.netbanking-jwbk.ga/auth/otp28dljyor,phishing,brand_in_hostname,100,Phishing,309.8,[high] Mimics instagram.com using a different domain | [medium] Unusually high number of subdomains
+https://аpple.in/verify/account,phishing,homoglyph_unicode,92,Phishing,304.6,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating apple.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://uidaі.co/auth/otp,phishing,homoglyph_unicode,92,Phishing,401.4,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating uidai.gov.in | [medium] Uses internationalized Punycode (xn--) domain
+https://login.github.com/,safe,whitelisted_official_brand,0,Safe,326.2,
+https://apple.com.wallet-vl1p.top/signin.html1owuwl45,phishing,brand_in_hostname,100,Phishing,385.2,[high] Mimics apple.com using a different domain
+http://update-google-signin.info/login.phpl9ryydpz,phishing,brand_word_unrelated,100,Phishing,321.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'google' but is not google.com
+https://micr0soft.co/verify/account,phishing,leetspeak,99,Phishing,364.4,[high] Looks like a misspelling of microsoft.com | [medium] Multiple suspicious keywords detected in URL
+https://login.microsoftonline.com/health,safe,legit_brand_substring,15,Safe,435.0,
+https://www.münchen.de/service/kontakt,safe,legit_idn,22,Safe,437.5,[low] Uses internationalized Punycode (xn--) domain
+https://www.apple.com@gar7w28.tk/confirm?session=9sbn9f4h,phishing,ip_or_at_trick,100,Phishing,5631.4,[low] High density of special characters | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://paypal.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,292.0,[low] High density of special characters
+https://login.microsoftonline.com/index.html,safe,legit_brand_substring,15,Safe,524.0,
+https://www.thapar.edu/article/2026/12/03/research-update-inkpk9hgkh,safe,mature_long_url,15,Safe,494.4,
+https://icicibank.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,383.3,[low] High density of special characters
+https://xn--irtc-m6d.com/secure/update?id=j8gy10gw,phishing,homoglyph_punycode,100,Phishing,372.6,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://secure.hdfcbank.com/account/settings/security?ref=nav&session=8e2c2pjyt36s,safe,whitelisted_official_brand,10,Safe,311.2,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://n3tflix.net/kyc/update,phishing,leetspeak,85,Phishing,317.4,[high] Looks like a misspelling of netflix.com
+https://stackoverflow.com/courses/machine-learning?utm_source=home&ref=3lszatx7yf,safe,mature_long_url,15,Safe,704.2,[low] High density of special characters
+https://login.paytm.com.support-dwsw.ga/secure/update?id=pe962cv0,phishing,brand_in_hostname,100,Phishing,365.6,[high] Mimics paytm.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://www.who.int/article/2026/12/03/research-update-iryeqwxkn3,safe,mature_long_url,15,Safe,693.0,
+https://support.paytm.com/,safe,whitelisted_official_brand,1,Safe,281.3,
+https://irсtc.com/login.php,phishing,homoglyph_unicode,92,Phishing,378.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://cnn.com/questions/72916/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,4314.8,
+https://www.köln.de/de/hilfe,safe,legit_idn,0,Safe,294.7,[low] Uses internationalized Punycode (xn--) domain
+https://flpkart.com/login.php0e7523ry,phishing,typosquat,100,Phishing,344.8,[high] Looks like a misspelling of flipkart.com
+https://www.bücher.de/en/about,safe,legit_idn,0,Safe,1910.2,[low] Uses internationalized Punycode (xn--) domain
+https://kaggle.com/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,1136.1,
+https://support.paytm.com/kyc/update-details?ref=pi9gv4njo1s0,safe,whitelisted_official_brand,10,Safe,378.2,
+https://xn--fcebook-2fg.com/webscr?cmd=_login,phishing,homoglyph_punycode,100,Phishing,274.3,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating facebook.com | [medium] Uses internationalized Punycode (xn--) domain
+http://verify-instagram-signin.live/webscr?cmd=_login,phishing,brand_word_unrelated,100,Phishing,240.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'instagram' but is not instagram.com
+https://paypaal.net/kyc/update,phishing,typosquat,85,Phishing,267.0,[high] Looks like a misspelling of paypal.com
+https://netbanking.whatsapp.com/verify/email?token=p2jfhprpvddn&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,262.3,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.düsseldorf.de,safe,legit_idn,5,Safe,277.1,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://sbі.com/kyc/update,phishing,homoglyph_unicode,92,Phishing,320.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating sbi.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://www.nytimes.com/r/netsec/comments/hc8mwkluvr/discussion/?sort=top,safe,mature_long_url,15,Safe,221.7,
+https://www.reddit.com/article/2026/12/03/research-update-whbmxp9aer,safe,mature_long_url,15,Safe,1059.2,
+https://login.microsoft.com.signin-591q.cf/kyc/update1nmjrmqv,phishing,brand_in_hostname,100,Phishing,351.6,[high] Mimics microsoft.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://www.githubstatus.com/docs,safe,legit_brand_substring,5,Safe,1257.9,
+https://aрple.com/verify/account,phishing,mixed_script,92,Phishing,368.6,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating apple.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+http://203.0.113.209/github/auth/otptdjq9yyf,phishing,ip_or_at_trick,100,Phishing,241.4,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://payppal.com/auth/otp,phishing,typosquat,85,Phishing,286.1,[high] Looks like a misspelling of paypal.com
+https://instgaram.co/webscr?cmd=_login,phishing,typosquat,92,Phishing,267.5,[high] Looks like a misspelling of instagram.com
+https://developer.uidai.gov.in/account/settings/security?ref=nav&session=xxiq8cjyrqph,safe,whitelisted_official_brand,10,Safe,336.4,[low] High density of special characters
+https://www.köln.de/anmelden,safe,legit_idn,0,Safe,357.9,[low] Uses internationalized Punycode (xn--) domain
+http://203.0.113.175/uidai/webscr?cmd=_loginc9e9vtae,phishing,ip_or_at_trick,100,Phishing,358.2,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://www.düsseldorf.de/de/hilfe,safe,legit_idn,10,Safe,383.6,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.mozilla.org/courses/machine-learning?utm_source=home&ref=9mxoa1qh9h,safe,mature_long_url,15,Safe,1639.6,[low] High density of special characters
+https://mail.icicibank.com/verify/email?token=9s0nsmp3eltl&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,298.7,[low] High density of special characters
+https://login.amazon.com.kyc-x1aq.online/login.php,phishing,brand_in_hostname,100,Phishing,457.5,[high] Mimics amazon.com using a different domain | [medium] Unusually high number of subdomains
+https://fliρkart.com/auth/otp,phishing,mixed_script,92,Phishing,385.8,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating flipkart.com | [medium] Uses internationalized Punycode (xn--) domain
+https://nytimes.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,790.1,[low] High density of special characters
+https://iitr.ac.in/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,333.5,
+https://www.dropbox.com.secure-dcmf.online/kyc/updated35trvem,phishing,brand_in_hostname,100,Phishing,358.1,[high] Mimics dropbox.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://www.müller.de/anmelden,safe,legit_idn,65,Suspicious,406.5,"[high] Invalid, expired, or untrusted SSL certificate | [low] Uses internationalized Punycode (xn--) domain"
+https://hdfсbank.com/confirm?session=,phishing,homoglyph_unicode,100,Phishing,459.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating hdfcbank.com | [medium] Uses internationalized Punycode (xn--) domain
+https://login.amazon.in/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,299.5,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://cnn.com/search?q=confusion+matrix&page=2,safe,mature_long_url,15,Safe,389.6,[low] High density of special characters
+https://iccibank.com/verify/account,phishing,typosquat,85,Phishing,367.1,[high] Looks like a misspelling of icicibank.com | [medium] Multiple suspicious keywords detected in URL
+https://www.w3schools.com/r/netsec/comments/dndple72b1/discussion/?sort=top,safe,mature_long_url,15,Safe,2174.3,
+https://whatsаpp.com/auth/otp,phishing,homoglyph_unicode,92,Phishing,290.7,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating whatsapp.com | [medium] Uses internationalized Punycode (xn--) domain
+https://netbanking.amazon.in/,safe,whitelisted_official_brand,3,Safe,364.6,
+https://ndtv.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,1467.7,[low] High density of special characters
+https://netbanking.dropbox.com/kyc/update-details?ref=iluijrlmv6l7,safe,whitelisted_official_brand,10,Safe,467.5,[medium] Multiple suspicious keywords detected in URL
+https://secure.netflix.com/verify/email?token=7cwdaa3rj2xb&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,374.5,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://medium.com/article/2026/12/03/research-update-1dzvnrcdin,safe,mature_long_url,15,Safe,1233.8,
+https://paytm.com.login-yqm2.tk/secure/update?id=tyovqg17,phishing,brand_in_hostname,100,Phishing,411.3,[high] Mimics paytm.com using a different domain | [medium] Multiple suspicious keywords detected in URL
+http://login-icicibank-confirm.top/webscr?cmd=_login,phishing,brand_word_unrelated,100,Phishing,347.9,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'icicibank' but is not icicibank.com
+https://secure.google.com/verify/email?token=zv9ayi5bu42l&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,293.2,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://uidi.com/kyc/update,phishing,typosquat,85,Phishing,318.3,[high] Looks like a misspelling of uidai.gov.in
+https://icicιbank.com/webscr?cmd=_login4wichsf0,phishing,mixed_script,100,Phishing,328.6,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating icicibank.com | [medium] Uses internationalized Punycode (xn--) domain
+https://goo-gle.com/login.phpg3pp3gi8,phishing,leetspeak,100,Phishing,300.7,[high] Looks like a misspelling of google.com
+https://developer.sbi.co.in/,safe,whitelisted_official_brand,1,Safe,349.0,
+https://wikipedia.org/r/netsec/comments/jghk5ktyiw/discussion/?sort=top,safe,mature_long_url,15,Safe,1071.3,
+https://www.münchen.de/de/hilfe,safe,legit_idn,0,Safe,346.2,[low] Uses internationalized Punycode (xn--) domain
+https://accounts.amazon.com/help/contact-us?topic=billing&id=8bn6e4x97w3z,safe,whitelisted_official_brand,10,Safe,314.9,[low] High density of special characters
+https://аpple.com/login.phprjl7v4tx,phishing,mixed_script,100,Phishing,329.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating apple.com | [medium] Uses internationalized Punycode (xn--) domain
+https://банк.hdfcbank-kyc-xml.info/confirm?session=,phishing,mixed_script,100,Phishing,374.6,[high] Mixed scripts across domain labels (CYRILLIC + LATIN) | [medium] Uses internationalized Punycode (xn--) domain
+https://www.paypalobjects.com/index.html,safe,legit_brand_substring,15,Safe,2329.7,
+https://lh3.googleusercontent.com/api/v2/info,safe,legit_brand_substring,15,Safe,3070.7,
+https://xn--facebok-ejg.com/confirm?session=,phishing,homoglyph_punycode,100,Phishing,286.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating facebook.com | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--udai-l9d.com/kyc/updatehq95y5y7,phishing,homoglyph_punycode,100,Phishing,380.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating uidai.gov.in | [medium] Uses internationalized Punycode (xn--) domain
+https://flipkatr.net/verify/account3pcnj103,phishing,typosquat,98,Phishing,285.5,[high] Looks like a misspelling of flipkart.com | [medium] Multiple suspicious keywords detected in URL
+https://www.githubstatus.com/index.html,safe,legit_brand_substring,15,Safe,428.9,
+https://googgle.com/webscr?cmd=_login,phishing,typosquat,100,Phishing,358.3,[high] Looks like a misspelling of google.com
+https://s3.amazonaws.com/v1/status,safe,legit_brand_substring,15,Safe,319.9,
+https://pаytm.com/kyc/update,phishing,homoglyph_unicode,92,Phishing,322.4,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating paytm.com | [medium] Uses internationalized Punycode (xn--) domain
+https://goog1e.com/secure/update?id=tmqgbgfx,phishing,leetspeak,100,Phishing,346.6,[high] Looks like a misspelling of google.com | [medium] Multiple suspicious keywords detected in URL
+https://netbanking.dropbox.com/,safe,whitelisted_official_brand,10,Safe,290.5,
+https://mail.flipkart.com/kyc/update-details?ref=29bc3tbhnulw,safe,whitelisted_official_brand,10,Safe,310.9,
+https://wha-tsapp.in/confirm?session=nas54re2,phishing,leetspeak,100,Phishing,506.0,[high] Looks like a misspelling of whatsapp.com
+https://xn--pypal-4ve.com/signin.html,phishing,homoglyph_punycode,100,Phishing,338.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating paypal.com | [medium] Uses internationalized Punycode (xn--) domain
+https://accounts.instagram.com/help/contact-us?topic=billing&id=eqxq60k0u4t0,safe,whitelisted_official_brand,10,Safe,278.9,[low] High density of special characters
+http://secure-dropbox-verify.click/signin.html,phishing,brand_word_unrelated,100,Phishing,266.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'dropbox' but is not dropbox.com
+https://mail.facebook.com/,safe,whitelisted_official_brand,1,Safe,358.1,
+https://android.googlesource.com,safe,legit_brand_substring,3,Safe,360.8,
+https://cloudflare.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,1565.4,[low] High density of special characters
+https://xn--microsft-sbh.com/confirm?session=,phishing,homoglyph_punycode,100,Phishing,471.6,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating microsoft.com | [medium] Uses internationalized Punycode (xn--) domain
+http://support-paypal-kyc.click/auth/otp,phishing,brand_word_unrelated,100,Phishing,352.8,[high] No HTTPS encryption | [medium] Uses the name 'paypal' but is not paypal.com
+https://www.adobe.com@kg4slyj.live/auth/otp,phishing,ip_or_at_trick,100,Phishing,3641.1,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://accounts.dropbox.com/help/contact-us?topic=billing&id=dpr7tphdvbqt,safe,whitelisted_official_brand,10,Safe,274.2,[low] High density of special characters
+https://secure.dropbox.com/,safe,whitelisted_official_brand,0,Safe,334.3,
+https://secure.icicibank.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,263.9,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://secure.instagram.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,333.9,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+http://support-github-netbanking.live/verify/account,phishing,brand_word_unrelated,100,Phishing,326.6,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'github' but is not github.com
+https://www.müller.de/de/hilfe,safe,legit_idn,65,Suspicious,334.5,"[high] Invalid, expired, or untrusted SSL certificate | [low] Uses internationalized Punycode (xn--) domain"
+https://faceboоk.com/kyc/update,phishing,mixed_script,92,Phishing,775.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating facebook.com | [medium] Uses internationalized Punycode (xn--) domain
+https://pаytm.co/kyc/update,phishing,homoglyph_unicode,92,Phishing,324.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating paytm.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.düsseldorf.de/service/kontakt,safe,legit_idn,14,Safe,353.3,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.google.com.verify-p401.ga/kyc/update,phishing,brand_in_hostname,99,Phishing,306.7,[high] Mimics google.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://xn--nstagram-shh.com/kyc/updatexgx7b5xr,phishing,homoglyph_punycode,100,Phishing,381.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating instagram.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.bücher.de/service/kontakt,safe,legit_idn,23,Safe,459.9,[low] Uses internationalized Punycode (xn--) domain
+https://secure.ebay.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,411.9,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+http://203.0.113.236/hdfcbank/verify/account,phishing,ip_or_at_trick,100,Phishing,317.5,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name | [medium] Multiple suspicious keywords detected in URL
+https://netfilx.com/verify/accountchkxqj50,phishing,typosquat,100,Phishing,300.3,[high] Looks like a misspelling of netflix.com | [medium] Multiple suspicious keywords detected in URL
+https://netfliix.com/kyc/update,phishing,typosquat,85,Phishing,293.5,[high] Looks like a misspelling of netflix.com
+https://paytrn.net/kyc/update,phishing,leetspeak,85,Phishing,388.3,[high] Looks like a misspelling of paytm.com
+https://uidaі.net/confirm?session=,phishing,homoglyph_unicode,92,Phishing,302.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating uidai.gov.in | [medium] Uses internationalized Punycode (xn--) domain
+https://www.whatsapp.com.netbanking-4jz1.site/auth/otp3ljdvahv,phishing,brand_in_hostname,100,Phishing,302.1,[high] Mimics whatsapp.com using a different domain | [medium] Unusually high number of subdomains
+https://instagam.com/auth/otpewlojpkf,phishing,typosquat,85,Phishing,225.7,[high] Looks like a misspelling of instagram.com
+https://addobe.co/kyc/update05dhro9f,phishing,typosquat,98,Phishing,324.8,[high] Looks like a misspelling of adobe.com
+https://sb1.com/kyc/update,phishing,leetspeak,85,Phishing,317.7,[high] Looks like a misspelling of sbi.co.in
+https://accounts.flipkart.com/account/settings/security?ref=nav&session=n23hutd8gkv9,safe,whitelisted_official_brand,10,Safe,360.8,[low] High density of special characters
+https://рaypal.com/auth/otp,phishing,homoglyph_unicode,92,Phishing,289.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating paypal.com | [medium] Uses internationalized Punycode (xn--) domain
+https://mail.amazon.in/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,298.0,[low] High density of special characters
+https://harvard.edu/news/technology-9g11n9j38z,safe,mature_long_url,15,Safe,2574.0,
+https://www.münchen.de,safe,legit_idn,0,Safe,334.8,[low] Uses internationalized Punycode (xn--) domain
+https://www.harvard.edu/courses/machine-learning?utm_source=home&ref=r84rdpphjw,safe,mature_long_url,15,Safe,2294.0,[low] High density of special characters
+https://www.düsseldorf.de/en/about,safe,legit_idn,10,Safe,326.5,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.instagram.com.netbanking-3ssj.buzz/confirm?session=,phishing,brand_in_hostname,100,Phishing,478.6,[high] Mimics instagram.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://login.github.com.netbanking-7wxo.click/auth/otp,phishing,brand_in_hostname,99,Phishing,298.7,[high] Mimics github.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://irrctc.com/signin.html57vu9g0a,phishing,typosquat,100,Phishing,295.7,[high] Looks like a misspelling of irctc.co.in
+https://g1thub.net/signin.html6yos4prv,phishing,leetspeak,98,Phishing,316.5,[high] Looks like a misspelling of github.com
+https://faceboook.co/signin.html,phishing,typosquat,91,Phishing,303.9,[high] Looks like a misspelling of facebook.com
+https://netflix.com.confirm-evw9.online/verify/account,phishing,brand_in_hostname,99,Phishing,346.0,[high] Mimics netflix.com using a different domain | [medium] Multiple suspicious keywords detected in URL
+https://lh3.googleusercontent.com/v1/status,safe,legit_brand_substring,15,Safe,309.6,
+https://mail.microsoft.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,355.0,[low] High density of special characters
+https://аккаунт.icicibank-account-wnu.ml/login.php,phishing,mixed_script,100,Phishing,312.2,[high] Mixed scripts across domain labels (CYRILLIC + LATIN) | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://micrоsoft.com/auth/otp6rlom9mn,phishing,homoglyph_unicode,100,Phishing,311.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating microsoft.com | [medium] Uses internationalized Punycode (xn--) domain
+https://netflix.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,328.2,[low] High density of special characters
+https://cnn.com/news/technology-lrnzf33gqn,safe,mature_long_url,15,Safe,375.3,
+https://icіcibank.net/secure/update?id=,phishing,homoglyph_unicode,96,Phishing,296.3,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating icicibank.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://icicibаnk.com/webscr?cmd=_logintkfxzl4n,phishing,homoglyph_unicode,100,Phishing,315.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating icicibank.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.nasa.gov/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,669.3,
+https://fonts.googleapis.com/static/main.css,safe,legit_brand_substring,15,Safe,344.1,
+http://account-amazon-kyc.xyz/confirm?session=,phishing,brand_word_unrelated,100,Phishing,331.7,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'amazon' but is not amazon.com
+https://gitһub.com/auth/otp,phishing,homoglyph_unicode,92,Phishing,337.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating github.com | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--linkedn-wog.com/signin.html,phishing,homoglyph_punycode,100,Phishing,532.4,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating linkedin.com | [medium] Uses internationalized Punycode (xn--) domain
+https://nptel.ac.in/questions/38301/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,2834.3,
+https://nasa.gov/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,408.8,
+https://icicibak.net/confirm?session=,phishing,typosquat,94,Phishing,313.2,[high] Looks like a misspelling of icicibank.com
+https://netbanking.ebay.com/account/settings/security?ref=nav&session=0rb8vuyvo8eo,safe,whitelisted_official_brand,10,Safe,327.9,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://isntagram.net/kyc/update,phishing,typosquat,85,Phishing,343.7,[high] Looks like a misspelling of instagram.com
+https://банк.github-update-7hy.icu/confirm?session=psveb7bt,phishing,mixed_script,100,Phishing,346.3,[high] Mixed scripts across domain labels (CYRILLIC + LATIN) | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.bbc.com/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,1550.6,
+https://www.münchen.de/de/suche?q=info,safe,legit_idn,70,Phishing,338.3,[low] Uses internationalized Punycode (xn--) domain
+https://instаgram.com/kyc/update,phishing,mixed_script,92,Phishing,319.3,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating instagram.com | [medium] Uses internationalized Punycode (xn--) domain
+https://secure.github.com/account/settings/security?ref=nav&session=5i2lrqd7t362,safe,whitelisted_official_brand,10,Safe,352.5,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://app1e.com/verify/accountg4ab81s0,phishing,leetspeak,100,Phishing,347.3,[high] Looks like a misspelling of apple.com | [medium] Multiple suspicious keywords detected in URL
+https://netbanking.linkedin.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,355.6,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.düsseldorf.de/de/suche?q=info,safe,legit_idn,68,Suspicious,388.2,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://irctc.co.in/account/settings/security?ref=nav&session=mhv9dder1gkl,safe,whitelisted_official_brand,10,Safe,265.4,[low] High density of special characters
+https://www.facebook.com.confirm-xjti.top/webscr?cmd=_login,phishing,brand_in_hostname,100,Phishing,261.5,[high] Mimics facebook.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://nature.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,914.8,[low] High density of special characters
+https://irсtc.co/login.php,phishing,homoglyph_unicode,92,Phishing,373.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://www.whatsapp.com.secure-wmnt.ga/webscr?cmd=_login,phishing,brand_in_hostname,99,Phishing,294.9,[high] Mimics whatsapp.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://www.paypalobjects.com/health,safe,legit_brand_substring,11,Safe,347.6,
+https://netbanking.microsoft.com/kyc/update-details?ref=jdlog54d4y80,safe,whitelisted_official_brand,10,Safe,307.1,[medium] Multiple suspicious keywords detected in URL
+https://yahoo.com/news/technology-kxf8hjipcz,safe,mature_long_url,10,Safe,381.4,
+https://login.google.com/verify/email?token=jd7es3hrgbly&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,286.4,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.paypalobjects.com/static/main.css,safe,legit_brand_substring,15,Safe,453.5,
+https://whαtsapp.com/auth/otp,phishing,mixed_script,92,Phishing,416.9,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating whatsapp.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.mit.edu/courses/machine-learning?utm_source=home&ref=1j6vbu6dul,safe,mature_long_url,15,Safe,2870.3,[low] High density of special characters
+https://fonts.googleapis.com/docs,safe,legit_brand_substring,5,Safe,350.0,
+https://www.cloudflare.com/r/netsec/comments/pgx54fg0bf/discussion/?sort=top,safe,mature_long_url,15,Safe,644.9,
+https://www.köln.de/en/about,safe,legit_idn,0,Safe,397.5,[low] Uses internationalized Punycode (xn--) domain
+https://android.googlesource.com/health,safe,legit_brand_substring,15,Safe,389.2,
+https://g1thub.co/signin.htmlt90e3xcx,phishing,leetspeak,99,Phishing,371.1,[high] Looks like a misspelling of github.com
+https://sbi.co.in/help/contact-us?topic=billing&id=hsja94v2yewf,safe,whitelisted_official_brand,10,Safe,292.1,[low] High density of special characters
+https://3bay.com/confirm?session=sjp0avs8,phishing,leetspeak,100,Phishing,317.7,[high] Looks like a misspelling of ebay.com
+https://xn--iccibank-uhh.com/confirm?session=,phishing,homoglyph_punycode,100,Phishing,315.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating icicibank.com | [medium] Uses internationalized Punycode (xn--) domain
+http://signin-linkedin-billing.cf/login.php,phishing,brand_word_unrelated,100,Phishing,298.6,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'linkedin' but is not linkedin.com
+http://netbanking-paypal-netbanking.buzz/login.php59bleaba,phishing,brand_word_unrelated,100,Phishing,316.6,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'paypal' but is not paypal.com
+https://www.dropbox.com.verify-8z37.ga/kyc/updatehhtbla4d,phishing,brand_in_hostname,100,Phishing,329.3,[high] Mimics dropbox.com using a different domain | [medium] Multiple suspicious keywords detected in URL | [medium] Unusually high number of subdomains
+https://sbi.com.support-867t.click/secure/update?id=yp9pcr09,phishing,brand_in_hostname,100,Phishing,401.0,[medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'sbi' but is not sbi.co.in
+https://www.köln.de/de/suche?q=info,safe,legit_idn,69,Suspicious,376.4,[low] Uses internationalized Punycode (xn--) domain
+https://sb1.co/auth/otp,phishing,leetspeak,88,Phishing,332.3,[high] Looks like a misspelling of sbi.co.in
+https://mail.dropbox.com/verify/email?token=xg46z60xrt0s&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,374.7,[low] High density of special characters
+https://www.instagram.com@373oyam.buzz/kyc/updateokcugx6u,phishing,ip_or_at_trick,100,Phishing,4310.5,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://xn--bi-doc.com/secure/update?id=,phishing,homoglyph_punycode,99,Phishing,288.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating sbi.co.in | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://netfliх.com/verify/accountc4x78ary,phishing,homoglyph_unicode,100,Phishing,312.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating netflix.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://hdfcbanκ.com/secure/update?id=,phishing,mixed_script,100,Phishing,323.7,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating hdfcbank.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.dropbox.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com&service=mail,safe,whitelisted_official_brand,10,Safe,314.0,[low] High density of special characters
+https://s3.amazonaws.com/health,safe,legit_brand_substring,15,Safe,309.4,
+https://support.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,303.5,[low] High density of special characters
+https://irctc.co.in/account/settings/security?ref=nav&session=svwo641egj02,safe,whitelisted_official_brand,10,Safe,311.1,[low] High density of special characters
+https://netbanking.whatsapp.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,285.4,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://αdobe.com/secure/update?id=n0e09ah4,phishing,mixed_script,100,Phishing,298.0,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating adobe.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://login.sbi.co.in/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,297.5,[low] High density of special characters
+https://www.ebay.com@0ci206e.tk/signin.html,phishing,ip_or_at_trick,100,Phishing,5493.7,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://һdfcbank.in/confirm?session=,phishing,homoglyph_unicode,100,Phishing,933.7,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating hdfcbank.com | [medium] Uses internationalized Punycode (xn--) domain
+https://gihub.co/verify/account3dzwym7c,phishing,typosquat,99,Phishing,368.8,[high] Looks like a misspelling of github.com | [medium] Multiple suspicious keywords detected in URL
+https://www.paypalobjects.com/v1/status,safe,legit_brand_substring,15,Safe,380.8,
+https://xn--instagrm-76g.com/signin.html,phishing,homoglyph_punycode,100,Phishing,325.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating instagram.com | [medium] Uses internationalized Punycode (xn--) domain
+https://whaatsapp.in/confirm?session=,phishing,typosquat,100,Phishing,300.9,[high] Looks like a misspelling of whatsapp.com
+http://update-github-login.click/auth/otp,phishing,brand_word_unrelated,100,Phishing,353.2,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'github' but is not github.com
+https://xn--whatapp-mog.com/login.php,phishing,homoglyph_punycode,99,Phishing,339.3,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating whatsapp.com | [medium] Uses internationalized Punycode (xn--) domain
+https://goolge.co/kyc/update,phishing,typosquat,85,Phishing,313.4,[high] Looks like a misspelling of google.com
+https://www.githubstatus.com,safe,legit_brand_substring,1,Safe,307.7,
+https://wikipedia.org/search?q=confusion+matrix&page=2,safe,mature_long_url,15,Safe,298.9,[low] High density of special characters
+https://mail.flipkart.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,279.9,[low] High density of special characters
+https://ad0be.com/confirm?session=vc7unxuq,phishing,leetspeak,100,Phishing,312.5,[high] Looks like a misspelling of adobe.com
+https://xn--watsapp-uch.com/kyc/updatemjr2oqlr,phishing,homoglyph_punycode,100,Phishing,300.1,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating whatsapp.com | [medium] Uses internationalized Punycode (xn--) domain
+https://fonts.googleapis.com/v1/status,safe,legit_brand_substring,15,Safe,309.4,
+https://www.reddit.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,301.4,[low] High density of special characters
+https://lιnkedin.com/signin.htmlktm9g0av,phishing,mixed_script,100,Phishing,306.9,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating linkedin.com | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--eby-7cd.com/webscr?cmd=_loginz5kl016k,phishing,homoglyph_punycode,100,Phishing,301.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating ebay.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.nytimes.com/article/2026/12/03/research-update-9d50dk6zzy,safe,mature_long_url,15,Safe,332.4,
+https://www.mozilla.org/questions/32572/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,303.1,
+https://www.mozilla.org/questions/31956/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,298.6,
+https://www.icicibank.com@5yh27tr.xyz/confirm?session=,phishing,ip_or_at_trick,100,Phishing,3351.6,[low] High density of special characters | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://netbanking.netflix.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,369.0,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://lh3.googleusercontent.com/health,safe,legit_brand_substring,15,Safe,346.3,
+https://ad0be.com/signin.html,phishing,leetspeak,89,Phishing,448.7,[high] Looks like a misspelling of adobe.com
+http://203.0.113.229/apple/confirm?session=f0efiq92,phishing,ip_or_at_trick,100,Phishing,428.5,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://mail.netflix.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,331.9,[low] High density of special characters
+https://xn--ropbox-vug.com/verify/account,phishing,homoglyph_punycode,100,Phishing,279.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating dropbox.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://xn--sb-ioc.com/verify/account,phishing,homoglyph_punycode,96,Phishing,685.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating sbi.co.in | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://dropboх.in/auth/otp,phishing,homoglyph_unicode,92,Phishing,299.2,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating dropbox.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.wikipedia.org/news/technology-xh9gahb7n9,safe,mature_long_url,15,Safe,316.8,
+http://wallet-sbi-support.xyz/webscr?cmd=_login,phishing,brand_word_unrelated,100,Phishing,347.2,[high] No HTTPS encryption | [medium] Uses the name 'sbi' but is not sbi.co.in
+https://www.sbi.com@74vn4qa.live/kyc/updatek3k35qap,phishing,ip_or_at_trick,100,Phishing,2006.1,[low] Could not verify SSL certificate (HTTPS host unreachable)
+http://203.0.113.102/github/webscr?cmd=_loginh7nbz2p5,phishing,ip_or_at_trick,100,Phishing,313.0,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://www.icicibank.com.confirm-ytwb.online/auth/otp,phishing,brand_in_hostname,96,Phishing,276.0,[high] Mimics icicibank.com using a different domain | [medium] Unusually high number of subdomains
+https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,321.2,[low] High density of special characters
+https://mail.ebay.com/,safe,whitelisted_official_brand,0,Safe,253.3,
+https://www.amazon.com@wf345l0.info/kyc/update,phishing,ip_or_at_trick,100,Phishing,1952.8,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://netbanking.microsoft.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,298.2,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.instagram.com/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,273.9,[low] High density of special characters
+https://ebαy.com/confirm?session=hmwtr2ug,phishing,mixed_script,100,Phishing,314.0,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating ebay.com | [medium] Uses internationalized Punycode (xn--) domain
+http://login-microsoft-account.click/signin.htmlcgiib4ah,phishing,brand_word_unrelated,100,Phishing,295.3,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'microsoft' but is not microsoft.com
+https://googgle.net/login.php,phishing,typosquat,85,Phishing,258.6,[high] Looks like a misspelling of google.com
+https://paypa1.com/secure/update?id=,phishing,leetspeak,100,Phishing,411.1,[high] Looks like a misspelling of paypal.com | [medium] Multiple suspicious keywords detected in URL
+https://www.mozilla.org/questions/20890/how-to-parse-urls?answertab=votes,safe,mature_long_url,15,Safe,364.5,
+https://www.python.org/article/2026/12/03/research-update-6jownjz7e8,safe,mature_long_url,15,Safe,329.5,
+https://u1dai.net/signin.htmlsss2j5ru,phishing,leetspeak,97,Phishing,300.7,[high] Looks like a misspelling of uidai.gov.in
+https://xn--iicibank-fch.com/secure/update?id=,phishing,homoglyph_punycode,100,Phishing,357.7,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating icicibank.com | [medium] Multiple suspicious keywords detected in URL | [medium] Uses internationalized Punycode (xn--) domain
+https://www.flipkart.com@jesheat.live/signin.html,phishing,ip_or_at_trick,100,Phishing,2018.8,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.githubstatus.com/,safe,legit_brand_substring,1,Safe,387.1,
+https://xn--netfix-zkg.com/login.php,phishing,homoglyph_punycode,96,Phishing,333.0,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating netflix.com | [medium] Uses internationalized Punycode (xn--) domain
+https://microѕoft.in/auth/otp,phishing,homoglyph_unicode,92,Phishing,418.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating microsoft.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.paypalobjects.com/api/v2/info,safe,legit_brand_substring,15,Safe,432.8,
+https://thehindu.com/article/2026/12/03/research-update-xwjkc13scu,safe,mature_long_url,15,Safe,3219.9,
+https://netbanking.icicibank.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.in%2F,safe,whitelisted_official_brand,10,Safe,1908.2,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://www.githubstatus.com/static/main.css,safe,legit_brand_substring,15,Safe,330.9,
+https://support.hdfcbank.com/verify/email?token=kmwzjclb1jbt&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,319.7,[low] High density of special characters
+https://xn--irtc-m6d.com/webscr?cmd=_login,phishing,homoglyph_punycode,100,Phishing,318.3,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://linkedіn.com/confirm?session=9uekqoaz,phishing,mixed_script,100,Phishing,314.4,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating linkedin.com | [medium] Uses internationalized Punycode (xn--) domain
+https://netbanking.adobe.com/account/settings/security?ref=nav&session=fi33z2ryq0qa,safe,whitelisted_official_brand,10,Safe,304.4,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://fonts.googleapis.com/index.html,safe,legit_brand_substring,15,Safe,453.9,
+https://www.icicibank.com/account/settings/security?ref=nav&session=p4whlmlb3q92,safe,whitelisted_official_brand,10,Safe,287.8,[low] High density of special characters
+http://203.0.113.60/instagram/secure/update?id=gv5p89q7,phishing,ip_or_at_trick,100,Phishing,235.0,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name | [medium] Multiple suspicious keywords detected in URL
+https://www.bücher.de/anmelden,safe,legit_idn,0,Safe,306.4,[low] Uses internationalized Punycode (xn--) domain
+https://what-sapp.com/login.php,phishing,leetspeak,94,Phishing,359.1,[high] Looks like a misspelling of whatsapp.com
+https://paytrn.com/signin.htmlczwfgxg8,phishing,leetspeak,100,Phishing,280.4,[high] Looks like a misspelling of paytm.com
+https://www.düsseldorf.de/de/aktuelles,safe,legit_idn,27,Safe,311.5,[low] Uses internationalized Punycode (xn--) domain | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://irctc.co.in/login?next=%2Fdashboard%2Fhome&lang=en,safe,whitelisted_official_brand,10,Safe,307.3,[low] High density of special characters
+http://wallet-paytm-netbanking.site/auth/otplz034ldh,phishing,brand_word_unrelated,100,Phishing,341.4,[high] No HTTPS encryption | [medium] Uses the name 'paytm' but is not paytm.com
+https://www.microsoft.com@g6jinpt.xyz/kyc/update,phishing,ip_or_at_trick,100,Phishing,3686.2,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.münchen.de/de/aktuelles,safe,legit_idn,0,Safe,324.8,[low] Uses internationalized Punycode (xn--) domain
+https://www.paypal.com@1lhnb77.tk/secure/update?id=fmfnzdte,phishing,ip_or_at_trick,100,Phishing,5610.4,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters | [low] Could not verify SSL certificate (HTTPS host unreachable)
+https://www.paytm.com/kyc/update-details?ref=327p7acu83z8,safe,whitelisted_official_brand,10,Safe,367.3,
+http://203.0.113.215/icicibank/secure/update?id=,phishing,ip_or_at_trick,100,Phishing,374.4,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name | [medium] Multiple suspicious keywords detected in URL
+https://www.linkedin.com@37qii0x.cf/login.phpo8aomjhh,phishing,ip_or_at_trick,100,Phishing,5658.0,[low] Could not verify SSL certificate (HTTPS host unreachable)
+https://support.linkedin.com/kyc/update-details?ref=8qgg4ssi7gom,safe,whitelisted_official_brand,10,Safe,265.8,
+https://www.cloudflare.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,345.4,[low] High density of special characters
+https://secure.amazon.com/kyc/update-details?ref=7ngxceyf3zwo,safe,whitelisted_official_brand,10,Safe,438.8,[medium] Multiple suspicious keywords detected in URL
+https://www.köln.de/de/aktuelles,safe,legit_idn,4,Safe,232.1,[low] Uses internationalized Punycode (xn--) domain
+https://www.google.com/verify/email?token=sc63ksnbmgzr&utm_source=newsletter,safe,whitelisted_official_brand,10,Safe,282.8,[low] High density of special characters
+https://login.hdfcbank.com/account/settings/security?ref=nav&session=3fd6gwms6198,safe,whitelisted_official_brand,10,Safe,316.8,[medium] Multiple suspicious keywords detected in URL | [low] High density of special characters
+https://ndtv.com/docs/3/library/urllib.parse.html,safe,mature_long_url,15,Safe,256.2,
+https://facebоok.com/signin.html,phishing,mixed_script,97,Phishing,321.8,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating facebook.com | [medium] Uses internationalized Punycode (xn--) domain
+https://adοbe.com/kyc/updatepu0plej5,phishing,mixed_script,100,Phishing,314.4,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating adobe.com | [medium] Uses internationalized Punycode (xn--) domain
+https://www.githubstatus.com/v1/status,safe,legit_brand_substring,15,Safe,271.4,
+https://1rctc.com/verify/account,phishing,leetspeak,98,Phishing,257.3,[high] Looks like a misspelling of irctc.co.in | [medium] Multiple suspicious keywords detected in URL
+https://іrctc.co/confirm?session=y726lo3s,phishing,homoglyph_unicode,99,Phishing,263.9,[high] Mixed-script homoglyph characters detected (CYRILLIC + LATIN) | [high] Homoglyph spoof impersonating irctc.co.in | [medium] Uses internationalized Punycode (xn--) domain
+https://www.nature.com/wiki/Special:Search?search=phishing+detection&go=Go,safe,mature_long_url,15,Safe,248.1,[low] High density of special characters
+https://www.bücher.de/de/suche?q=info,safe,legit_idn,76,Phishing,330.6,[low] Uses internationalized Punycode (xn--) domain
+http://wallet-facebook-wallet.icu/secure/update?id=4c5gr49y,phishing,brand_word_unrelated,100,Phishing,315.2,[high] No HTTPS encryption | [medium] Multiple suspicious keywords detected in URL | [medium] Uses the name 'facebook' but is not facebook.com
+http://203.0.113.206/apple/auth/otpbsd4oddt,phishing,ip_or_at_trick,100,Phishing,328.1,[high] No HTTPS encryption | [high] Uses raw IP address instead of domain name
+https://www.bücher.de/de/aktuelles,safe,legit_idn,5,Safe,281.4,[low] Uses internationalized Punycode (xn--) domain
+https://githυb.com/auth/otp,phishing,mixed_script,92,Phishing,286.6,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating github.com | [medium] Uses internationalized Punycode (xn--) domain
+https://amαzon.com/confirm?session=,phishing,mixed_script,92,Phishing,280.8,[high] Mixed-script homoglyph characters detected (GREEK + LATIN) | [high] Homoglyph spoof impersonating amazon.com | [medium] Uses internationalized Punycode (xn--) domain

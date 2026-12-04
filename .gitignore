@@ -6,6 +6,7 @@ backend/node_modules/
 # Environment variables (never commit real secrets)
 .env
 backend/.env
+ml/.env
 
 # Build output
 dist/
